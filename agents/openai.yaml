@@ -1,0 +1,4 @@
+interface:
+  display_name: "嘉立创 EDA 审板"
+  short_description: "检查嘉立创专业版 PCB 的覆铜连通、供电、去耦与 BGA 扇出"
+  default_prompt: "请用 $easyeda-pcb-review 只读审查我指定的 PCB，优先列出有证据且能定位的问题。"

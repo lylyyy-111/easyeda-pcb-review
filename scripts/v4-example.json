@@ -1,0 +1,17 @@
+{
+  "power_nets": ["3V3", "VDD", "VDDIO"],
+  "reference_net": "GND",
+  "ic_refs": [],
+  "bga_refs": ["U1"],
+  "decap_mil": 100,
+  "decap_return_mil": 60,
+  "pdn_targets": {"VDD": {"step_a": 0.3, "ripple_mv": 30, "hold_ns": 20}},
+  "dc_cases": [
+    {
+      "source": "IN", "load": "OUT",
+      "return_source": "RTN", "return_load": "RET",
+      "layer": 1, "sheet_mohm": 0.5, "grid_mil": 1,
+      "current_a": 2, "budget_mv": 15
+    }
+  ]
+}

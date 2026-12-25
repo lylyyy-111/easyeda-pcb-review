@@ -1,0 +1,15 @@
+{
+  "ratio": 2,
+  "short_mil": 2,
+  "max_return_mil": 50,
+  "min_width_mil": null,
+  "skew_mil": 10,
+  "gap_mil": 4,
+  "void_mil": 20,
+  "return_mil": 100,
+  "power_nets": null,
+  "signal_nets": null,
+  "pairs": [],
+  "reference_net": "GND",
+  "reference_layers": {}
+}

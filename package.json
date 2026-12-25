@@ -1,0 +1,16 @@
+{
+  "name": "easyeda-pcb-review",
+  "version": "4.0.0",
+  "private": true,
+  "license": "Apache-2.0",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node scripts/test_live.mjs"
+  },
+  "dependencies": {
+    "ws": "^8.18.3"
+  }
+}

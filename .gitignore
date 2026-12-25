@@ -1,0 +1,26 @@
+# Never commit real PCB projects, extracted files, or reports.
+*.epro2
+*.epru
+*.epro
+*.zip
+*.pcbdoc
+*.PcbDoc
+*.SchDoc
+*.kicad_pcb
+*.csv
+*.log
+.env*
+*.pem
+*.key
+checks/*
+!checks/pdn.epro2
+reports/
+work/
+audit.json
+index.html
+node_modules/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
